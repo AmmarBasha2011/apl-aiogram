@@ -1,0 +1,20 @@
+{
+  "name": "aiogram",
+  "package": "aiogram",
+  "version": "1.0.0",
+  "title": "مكتبة aiogram — بوتات تيليجرام للغة APL",
+  "description": "بوتات تيليجرام. كلمات عربية للغة APL تلف حزمة aiogram.",
+  "entry": "aiogram_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aiogram"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aiogram"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aiogram"
+}
