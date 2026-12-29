@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة aiogram للغة APL
 
 بوتات تيليجرام. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aiogram`.
